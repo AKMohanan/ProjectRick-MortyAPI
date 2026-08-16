@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="style/style.css" rel="stylesheet">
+    <title>Rick and Morty Characters</title>
+</head>
+<body>
+    <div id="content">
+        <h1>Welcome to the Rick and Morty Character Page</h1>
+        <form action="/" method="POST">
+        <label for="pageno">Please enter a page number from 1 to 42</label>
+        <input type="number" name="pageno">
+        <label for="charno">Please enter a character number from 1 to 20</label>
+        <input name="charno" type="number">
+        <button type="submit">Get Character</button>
+        </form>
+        
+        <h2><%=charname %></h2>
+        <img src="<%=imagelink %>" alt="sorry i messed up, the image did not load">
+            <footer>Made using https://rickandmortyapi.com</footer>
+    </div>
+
+
+</body>
+</html>

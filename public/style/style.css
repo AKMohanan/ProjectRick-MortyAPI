@@ -1,0 +1,25 @@
+*{
+ background-color: black;
+ color: hotpink;   
+}
+
+#content{
+    display:flex;
+    flex-direction: column;
+    height: 90vh;
+    justify-content: center;
+    align-items: center;
+}
+
+#content>img{
+   height:50vh;
+}
+h1{
+    margin: 50px;
+}
+form{
+    margin-bottom:30px;
+}
+footer{
+    margin:20px;
+}
